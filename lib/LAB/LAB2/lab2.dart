@@ -1,3 +1,11 @@
+Future<void> main() async {
+  exercise1();
+  exercise2();
+  exercise3();
+  exercise4();
+  await exercise5();
+}
+
 void exercise1(){
   String name = "Cuong";
   int age = 21;
